@@ -149,7 +149,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ECS.CubeSpawnAuthoringComponent
   prefab: {fileID: 3226465350925692141, guid: 10a5a1d1bd9b33e41b52f3d883dbeb83, type: 3}
-  spawnRate: 1
+  spawnRate: 0.1
 --- !u!4 &630361723
 Transform:
   m_ObjectHideFlags: 0
